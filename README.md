@@ -7,6 +7,10 @@ Personal build pipeline for [AndroidAPS](https://github.com/nightscout/AndroidAP
 
 > **Attribution note:** The scripts here are hand-written and hand-debugged. This README was drafted with LLM assistance, but the pipeline it documents was not "vibe coded".
 
+## Version Status
+
+**2026-12-01** The script completed a successful build for v4.0.1
+
 ## What it does
 
 1. Clones or updates `nightscout/AndroidAPS` at the latest tagged release
