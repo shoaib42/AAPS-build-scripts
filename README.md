@@ -9,6 +9,7 @@ Personal build pipeline for [AndroidAPS](https://github.com/nightscout/AndroidAP
 
 ## Version Status
 
+**2026-12-29** The script completed a successful build for v4.0.2
 **2026-12-01** The script completed a successful build for v4.0.1
 
 ## What it does
